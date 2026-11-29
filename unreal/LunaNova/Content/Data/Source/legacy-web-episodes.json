@@ -1,0 +1,533 @@
+{
+  "episode1": [
+    {
+      "title": "Find our Moon!",
+      "label": "Look up!",
+      "narrator": "luna",
+      "story": "Nova was exploring the Moon. First, can you point to the Moon for me?",
+      "prompt": "Tap the Moon!",
+      "choices": [
+        {
+          "id": "moon",
+          "name": "The Moon",
+          "note": "Earth's space buddy",
+          "icon": "🌙"
+        },
+        {
+          "id": "earth",
+          "name": "Earth",
+          "note": "Our home planet",
+          "icon": "🌍"
+        },
+        {
+          "id": "sun",
+          "name": "The Sun",
+          "note": "Our very own star",
+          "icon": "☀️"
+        }
+      ],
+      "correct": "moon",
+      "hint": "It's the rocky world that travels around Earth.",
+      "wrong": "That's another space object! Try spotting Earth's moon.",
+      "solved": "Moon spotted! 🌙 It travels around Earth. You're an amazing detective!",
+      "fact": "The Moon is Earth's natural satellite. It orbits our planet.",
+      "badge": "Moon Spotter"
+    },
+    {
+      "title": "Moon Shape Magic!",
+      "label": "Follow the light!",
+      "narrator": "orbit",
+      "story": "Orbit thinks someone is changing the Moon's shape. Silly Orbit! Let's solve the puzzle.",
+      "prompt": "Move the Moon around Earth. Copy Luna's Moon photos, then test Orbit's big idea.",
+      "choices": [
+        {
+          "id": "light",
+          "name": "We see different sunlit parts",
+          "note": "As the Moon goes around Earth",
+          "icon": "🌗"
+        },
+        {
+          "id": "shadow",
+          "name": "Earth's shadow covers it nightly",
+          "note": "Every single night",
+          "icon": "🌘"
+        },
+        {
+          "id": "shape",
+          "name": "It changes its real shape",
+          "note": "From round to crescent",
+          "icon": "🧩"
+        }
+      ],
+      "correct": "light",
+      "hint": "The Sun always lights the half of the Moon that faces it. How much of that bright half can Luna see from Earth?",
+      "wrong": "Good thinking! But the Moon doesn't change shape. Try thinking about sunlight.",
+      "solved": "You cracked the light puzzle! The Moon stays round, but our view of its lit half changes.",
+      "fact": "Moon phases show different portions of its sunlit half. Earth's shadow causes eclipses, not normal phases.",
+      "badge": "Light Detective"
+    },
+    {
+      "title": "The Moon's Secret Side!",
+      "label": "Look around!",
+      "narrator": "luna",
+      "story": "Orbit found Nova's tracks. They lead around the Moon. Which side has Nova reached?",
+      "prompt": "Fly your camera around the Moon and scan the far side.",
+      "choices": [
+        {
+          "id": "near",
+          "name": "Near side",
+          "note": "Mostly faces Earth",
+          "icon": "🌎"
+        },
+        {
+          "id": "far",
+          "name": "Far side",
+          "note": "Faces away from Earth",
+          "icon": "🌕"
+        }
+      ],
+      "correct": "far",
+      "hint": "The far side is the part we can't normally see from Earth.",
+      "wrong": "That's the side that faces Earth! Let's look behind the Moon.",
+      "solved": "Found the clue! Nova has reached the far side. It still gets sunshine!",
+      "fact": "The Moon's far side faces away from Earth. It gets sunlight and darkness just like the near side.",
+      "badge": "Moon Mapper"
+    },
+    {
+      "title": "Help Our Signal!",
+      "label": "Fix the connection!",
+      "narrator": "cosmo",
+      "story": "Uh-oh! The Moon is in the way of Earth's radio messages to Nova. Can you make a signal bridge?",
+      "prompt": "Place a relay spacecraft where radio can travel to Earth and Nova.",
+      "choices": [
+        {
+          "id": "direct",
+          "name": "Straight through the Moon",
+          "note": "A direct radio signal",
+          "icon": "📻"
+        },
+        {
+          "id": "relay",
+          "name": "A relay spacecraft",
+          "note": "A space messenger",
+          "icon": "🛰️"
+        },
+        {
+          "id": "torch",
+          "name": "A super-bright flashlight",
+          "note": "Shine from Earth",
+          "icon": "🔦"
+        }
+      ],
+      "correct": "relay",
+      "hint": "Think of a messenger that can see both Earth and Nova.",
+      "wrong": "Oh, the Moon still gets in the way! Try a space messenger.",
+      "solved": "Beep beep! A space relay passes the message to Nova. It works!",
+      "fact": "A correctly positioned relay spacecraft can connect Earth with a rover on the Moon's far side.",
+      "badge": "Signal Saver"
+    },
+    {
+      "title": "The Big Space Reveal!",
+      "label": "Mystery solved!",
+      "narrator": "luna",
+      "story": "All our clues fit! What really happened to Nova? It's time to tell Captain Cosmo.",
+      "prompt": "Build the true science explanation using the clue tiles.",
+      "choices": [
+        {
+          "id": "hide",
+          "name": "Nova was hiding",
+          "note": "A game of space hide-and-seek",
+          "icon": "🙈"
+        },
+        {
+          "id": "cold",
+          "name": "The Moon turned off every radio",
+          "note": "Because it became cold",
+          "icon": "❄️"
+        },
+        {
+          "id": "answer",
+          "name": "The Moon blocked the signal",
+          "note": "A relay helps us reach Nova",
+          "icon": "✨"
+        }
+      ],
+      "correct": "answer",
+      "hint": "Remember the far side and the clever signal bridge!",
+      "wrong": "It's a mystery, but not magic! Think about where Nova drove.",
+      "solved": "HOORAY! Nova is safe. The Moon blocked the direct signal, and your relay helped us reconnect!",
+      "fact": "The rover was behind the Moon, so Earth could not contact it directly. A suitable relay provides another path.",
+      "badge": "Official Astro Detective"
+    }
+  ],
+  "episode2": [
+    {
+      "short": "STAR",
+      "title": "A star is blinking!",
+      "caption": "Find the light",
+      "voice": "luna",
+      "line": "Look through our space telescope! Which one is the star shining far away?",
+      "challenge": "Tap the glowing star!",
+      "hint": "A star makes its own light. A planet mostly reflects light.",
+      "fact": "Stars make their own light. Planets shine mostly by reflecting starlight.",
+      "award": "Star Spotter"
+    },
+    {
+      "short": "TRANSIT",
+      "title": "A tiny space shadow",
+      "caption": "Make a planet transit",
+      "voice": "orbit",
+      "line": "What if a tiny planet passed across our star? Slide it slowly and watch the starlight!",
+      "challenge": "Move the planet in front of the star until the brightness dips.",
+      "hint": "Try sliding the planet toward the middle of the glowing star.",
+      "fact": "A planet passing in front of its star from our viewpoint can block a little starlight. That is called a transit.",
+      "award": "Transit Tracker"
+    },
+    {
+      "short": "LIGHT",
+      "title": "Read the light clues",
+      "caption": "Discover a light curve",
+      "voice": "nova",
+      "line": "Beep-beep! Which of these telescope patterns shows a little dip in the light?",
+      "challenge": "Find the light curve with a dip!",
+      "hint": "Look for a line going down and then back up.",
+      "fact": "A light curve shows brightness over time. Transits can make small dips in a star's light curve.",
+      "award": "Light-Curve Wizard"
+    },
+    {
+      "short": "REPEAT",
+      "title": "Did it happen again?",
+      "caption": "Spot a repeating pattern",
+      "voice": "cosmo",
+      "line": "A single dip does not prove a planet is there. Watch a few more nights. Which pattern repeats regularly?",
+      "challenge": "Pick the regularly repeating dips!",
+      "hint": "Look for dips spaced by equal amounts of time.",
+      "fact": "Repeating dips can suggest an orbiting planet, but astronomers must also check other causes.",
+      "award": "Orbit Investigator"
+    },
+    {
+      "short": "REPORT",
+      "title": "The big discovery!",
+      "caption": "Write a discovery report",
+      "voice": "luna",
+      "line": "We found clues to a possible invisible planet! Put our three story pieces together for Captain Cosmo.",
+      "challenge": "Tap the three story pieces in the right order.",
+      "hint": "Start with the planet, then what it crossed, then what happened to the starlight.",
+      "fact": "An exoplanet is a planet beyond our solar system. Transit signals are clues to exoplanets, not proof by themselves.",
+      "award": "Exoplanet Detective"
+    }
+  ],
+  "episode3": [
+    {
+      "name": "Connect the dots!",
+      "short": "PATTERNS",
+      "tag": "⭐ Clue 1 · Sparkle sketch",
+      "speaker": "orbit",
+      "line": "Oh no! My sky map turned into floating dots! Tap stars 1, 2, 3 and 4 to draw a pretend star picture.",
+      "task": "Connect the numbered stars to make Orbit's own star pattern.",
+      "hint": "Start with 1. Follow the numbers all the way to 4!",
+      "fact": "People imagine pictures between stars. Astronomers use 88 named constellations with official sky boundaries. Our drawing is just a made-up pattern!",
+      "award": "Star Artist"
+    },
+    {
+      "name": "Three stars in a row",
+      "short": "ORION",
+      "tag": "✨ Clue 2 · Orion's Belt",
+      "speaker": "luna",
+      "line": "Captain Cosmo says three bright stars sit in a nearly straight row inside Orion. Can you spot the Belt among the extra stars?",
+      "task": "Tap the three stars that make Orion's Belt.",
+      "hint": "Find three stars lined up diagonally, close to the center.",
+      "fact": "Orion's Belt is a well-known line of three bright stars inside the Orion constellation. It's an asterism, or recognizable star pattern.",
+      "award": "Belt Finder"
+    },
+    {
+      "name": "The Southern Cross",
+      "short": "CRUX",
+      "tag": "🌟 Clue 3 · A sky compass",
+      "speaker": "nova",
+      "line": "Beep-beep! Our next map is for the Southern Cross. Find the four bright stars that form a cross in this simplified sky sketch!",
+      "task": "Tap the four stars of the cross.",
+      "hint": "Look for a tall top-to-bottom line, with a shorter left-to-right line.",
+      "fact": "The Southern Cross is a bright star pattern in the constellation Crux. It is best known in the Southern Hemisphere.",
+      "award": "Cross Explorer"
+    },
+    {
+      "name": "A trick of distance",
+      "short": "DISTANCE",
+      "tag": "🔭 Clue 4 · Change your view",
+      "speaker": "cosmo",
+      "line": "Stars can look close together in our sky even when they're far apart in space. Move our pretend spacecraft and watch the pattern change!",
+      "task": "Move the view slider to see the pattern from a different angle.",
+      "hint": "Move the slider almost all the way to the right to see a new viewpoint.",
+      "fact": "A constellation's stars can be at very different distances from us. They may form a familiar pattern from Earth but a different one from elsewhere.",
+      "award": "Space Perspective"
+    },
+    {
+      "name": "The final sky clue",
+      "short": "ATLAS",
+      "tag": "🗺️ Clue 5 · The lost atlas",
+      "speaker": "luna",
+      "line": "The map is nearly fixed! Which little star picture is the Big Dipper? Then let's discover why it has a special name.",
+      "task": "Find the Big Dipper, then tell Orbit if it is a whole constellation.",
+      "hint": "The Big Dipper looks like a bowl with a bent handle. It is part of Ursa Major, not an entire constellation.",
+      "fact": "The Big Dipper is an asterism within Ursa Major. Asterisms are recognizable star patterns; official constellations describe areas of the sky.",
+      "award": "Constellation Detective"
+    }
+  ],
+  "episode4": [
+    {
+      "title": "Ready for the Star Party?",
+      "short": "SAFETY",
+      "tag": "🌙 CLUE 1 · PICK THE PLACE",
+      "speaker": "cosmo",
+      "line": "Our night-sky party is beginning! First, let's choose a safe place where we can watch the stars together.",
+      "task": "Choose the best place to enjoy our pretend star party.",
+      "hint": "We should be somewhere familiar and safe, with a trusted adult.",
+      "fact": "Children should stargaze in a safe, familiar place with a trusted adult. You can enjoy this game indoors at any time.",
+      "award": "Safe Sky Explorer"
+    },
+    {
+      "title": "Turn Down the Glow!",
+      "short": "LIGHT",
+      "tag": "✨ CLUE 2 · REVEAL THE STARS",
+      "speaker": "orbit",
+      "line": "Our courtyard lights are glowing so brightly! Let's use our pretend light control to see how a darker sky reveals fainter stars.",
+      "task": "Move the city-light slider down to reveal the hidden stars.",
+      "hint": "Slide the brightness of the nearby lights toward LOW.",
+      "fact": "Light pollution brightens the sky and makes many faint stars harder to see. Our demo is simplified, not a real sky forecast.",
+      "award": "Dark Sky Detective"
+    },
+    {
+      "title": "Stars Have Colors!",
+      "short": "COLORS",
+      "tag": "🌟 CLUE 3 · A COLORFUL CLUE",
+      "speaker": "luna",
+      "line": "These stars look different! One is reddish, one golden, and one blue. Which color usually means a hotter star?",
+      "task": "Tap the star color that generally indicates a hotter surface.",
+      "hint": "It's surprising: the blue star is generally hotter than the red star.",
+      "fact": "Hot blue stars generally have higher surface temperatures than red stars. Color is one clue astronomers use to study stars.",
+      "award": "Star Color Scientist"
+    },
+    {
+      "title": "The Sky Time Machine",
+      "short": "EARTH",
+      "tag": "🕰️ CLUE 4 · WATCH THE SKY MOVE",
+      "speaker": "nova",
+      "line": "Beep beep! Can stars seem to move during the night? Spin our pretend sky clock to find out.",
+      "task": "Move the sky-time slider toward later in the night.",
+      "hint": "Move the slider toward the LATER IN THE NIGHT end and watch the stars.",
+      "fact": "Earth spins, so many stars appear to move across the night sky. Their actual paths depend on your location and the direction you look.",
+      "award": "Sky Clock Explorer"
+    },
+    {
+      "title": "My First Sky Journal",
+      "short": "JOURNAL",
+      "tag": "🔭 CLUE 5 · RECORD THE SKY",
+      "speaker": "luna",
+      "line": "We found so much tonight! Help Captain Cosmo record three astronomical sights from our make-believe sky.",
+      "task": "Collect three sky sights in your illustrated observation journal.",
+      "hint": "Select the Moon, a bright star, and a group of stars.",
+      "fact": "Astronomers record observations to compare what they see. You can keep a drawing journal even without a telescope.",
+      "award": "Official Stargazing Detective"
+    }
+  ],
+  "episode5": [
+    {
+      "short": "PARTS",
+      "name": "Build the Telescope!",
+      "tag": "🔧 CLUE 1 · TELESCOPE PARTS",
+      "voice": "nova",
+      "line": "Beep-beep! Captain Cosmo needs our help. Let's identify the three main parts of a simple telescope before we explore!",
+      "task": "Tap the objective, eyepiece and mount to collect all three parts.",
+      "hint": "The objective collects light, the eyepiece is where you look, and the mount holds the telescope steady.",
+      "fact": "A simple telescope uses an objective lens or mirror to gather light, an eyepiece to view the image, and a mount for support.",
+      "award": "Telescope Builder"
+    },
+    {
+      "short": "OPTICS",
+      "name": "Lens or Mirror?",
+      "tag": "🔬 CLUE 2 · HOW TELESCOPES WORK",
+      "voice": "cosmo",
+      "line": "Astronomers use two common designs. A refractor collects light with a lens. A reflector collects light using a curved mirror!",
+      "task": "Choose the correct light collector for each telescope design.",
+      "hint": "Refractor starts with a lens. Reflector starts with a mirror.",
+      "fact": "Refracting telescopes use an objective lens; reflecting telescopes use an objective mirror. Both collect and focus light.",
+      "award": "Optics Explorer"
+    },
+    {
+      "short": "FOCUS",
+      "name": "The Fuzzy Moon!",
+      "tag": "🌕 CLUE 3 · TURN THE FOCUS WHEEL",
+      "voice": "luna",
+      "line": "Wow! I see the Moon through our pretend telescope—but it's all blurry! Can you turn the focus wheel until the craters look clear?",
+      "task": "Adjust the focus slider until the Moon looks sharp.",
+      "hint": "Try around the middle of the slider. Watch the craters!",
+      "fact": "A telescope's focuser moves the eyepiece or detector to bring the image into focus. Sharpness is not the same.",
+      "award": "Moon Focus Master"
+    },
+    {
+      "short": "APERTURE",
+      "name": "Collect More Starlight!",
+      "tag": "✨ CLUE 4 · APERTURE SCIENCE",
+      "voice": "orbit",
+      "line": "Hey! The tiny stars are faint. What happens if our pretend telescope has a bigger light-collecting opening?",
+      "task": "Increase the simulated telescope aperture to reveal fainter stars.",
+      "hint": "Move the aperture slider toward the larger end.",
+      "fact": "A wider telescope objective generally collects more light, helping astronomers observe fainter objects. More magnification alone does not guarantee a better view.",
+      "award": "Light Collector"
+    },
+    {
+      "short": "TARGET",
+      "name": "Our First Moon Mission!",
+      "tag": "🏆 CLUE 5 · OBSERVE SAFELY",
+      "voice": "cosmo",
+      "line": "You're ready for a telescope mission! Choose a suitable night-sky target and tell us what a telescope actually does.",
+      "task": "Choose a suitable target, then complete the telescope science report.",
+      "hint": "The Moon is a good nighttime target. Never point a telescope or binoculars at the Sun.",
+      "fact": "A telescope gathers and focuses light. For this beginner adventure, observe the Moon at night; never aim a telescope at the Sun without specialized professional solar equipment and supervision.",
+      "award": "Official Telescope Detective"
+    }
+  ],
+  "finalChallenge": [
+    {
+      "topic": "The Moon",
+      "symbol": "🌙",
+      "prompt": "Tonight the Moon looks like a thin crescent. What happened to the rest of its round shape?",
+      "options": [
+        "It broke into smaller pieces",
+        "It is still round; we see only part of its sunlit half",
+        "The Sun made it flat",
+        "It moved inside Earth's shadow every night"
+      ],
+      "answer": 1,
+      "hint": "Think about which part of the Moon sunlight lights up from our viewpoint.",
+      "explanation": "The Moon stays round. The phases happen because we see changing amounts of its sunlit half orbits Earth."
+    },
+    {
+      "topic": "The Moon",
+      "symbol": "🌕",
+      "prompt": "Nova is exploring the far side of the Moon. Can Nova ever have daylight there?",
+      "options": [
+        "Yes, the far side gets sunlight too",
+        "No, the far side is always dark",
+        "Only if Earth turns on a lamp",
+        "No, the Moon blocks all sunlight"
+      ],
+      "answer": 0,
+      "hint": "The far side faces away from Earth—not always away from the Sun.",
+      "explanation": "Both lunar hemispheres experience day and night. 'Far side' means facing away from Earth, not permanently dark."
+    },
+    {
+      "topic": "Exoplanets",
+      "symbol": "🪐",
+      "prompt": "Two planets cross the face of the same star. If everything else is similar, which one is likely to block more light?",
+      "options": [
+        "The smaller planet",
+        "They must block exactly the same amount",
+        "The larger planet",
+        "Neither, because planets make their own light"
+      ],
+      "answer": 2,
+      "hint": "Imagine two round stickers of different sizes covering the same flashlight.",
+      "explanation": "A larger planet generally covers more of the same star's visible disk, so it can create a deeper transit dip."
+    },
+    {
+      "topic": "Exoplanets",
+      "symbol": "📉",
+      "prompt": "A telescope sees one dip in a star's brightness. What should a careful scientist conclude?",
+      "options": [
+        "A new planet is definitely confirmed",
+        "The telescope must be broken",
+        "All stars have planets",
+        "The dip is a clue, and other causes must be checked"
+      ],
+      "answer": 3,
+      "hint": "Good scientists check more than one explanation.",
+      "explanation": "A brightness dip can have different causes. Astronomers gather more observations before confirming an exoplanet."
+    },
+    {
+      "topic": "Constellations",
+      "symbol": "✨",
+      "prompt": "Why could the same group of stars look like a different shape from somewhere else in space?",
+      "options": [
+        "Stars are at different distances, so the viewing angle changes",
+        "Stars are painted on one flat ceiling",
+        "Every star immediately changes its name",
+        "The stars stop giving off light"
+      ],
+      "answer": 0,
+      "hint": "Think about how nearby and faraway objects line up from different places.",
+      "explanation": "The stars in a pattern are not all at the same distance. Changing viewpoint changes their apparent arrangement."
+    },
+    {
+      "topic": "Constellations",
+      "symbol": "🌌",
+      "prompt": "Two friends look at the sky from very different places on Earth. Must they see exactly the same star patterns?",
+      "options": [
+        "Yes, every place has the same view",
+        "Yes, if they stand on tiptoes",
+        "No, location and time affect which stars are visible",
+        "No, because some stars disappear when nobody looks"
+      ],
+      "answer": 2,
+      "hint": "The Earth is round and different parts of it face different directions.",
+      "explanation": "Which constellations are visible depends on where and when you observe. Some northern or southern sky patterns are not visible from every location."
+    },
+    {
+      "topic": "Stargazing",
+      "symbol": "🌠",
+      "prompt": "A town reduces unnecessary bright outdoor lighting but keeps paths safe. Why might more faint stars become visible?",
+      "options": [
+        "Stars suddenly move closer",
+        "Less skyglow makes faint starlight easier to see",
+        "The Moon grows larger",
+        "Earth starts turning faster"
+      ],
+      "answer": 1,
+      "hint": "Consider whether light from buildings can brighten the night sky.",
+      "explanation": "Light pollution brightens the night sky, hiding faint stars. Thoughtful lighting can help reveal them while preserving safety."
+    },
+    {
+      "topic": "Stargazing",
+      "symbol": "🌍",
+      "prompt": "Many stars appear to move across the night sky while you stand still. What is a main reason?",
+      "options": [
+        "All the stars race around Earth each night",
+        "Earth stops moving at sunset",
+        "The stars are falling toward you",
+        "Earth rotates, changing the direction we face"
+      ],
+      "answer": 3,
+      "hint": "What is our planet doing even when you feel still?",
+      "explanation": "Earth rotates, so many celestial objects appear to shift across the sky. The exact motion depends on the observer's location."
+    },
+    {
+      "topic": "Telescopes",
+      "symbol": "🔭",
+      "prompt": "Two telescopes have the same magnification, but one has a much larger mirror. Which can usually reveal fainter objects?",
+      "options": [
+        "The one with the larger mirror because it collects more light",
+        "The smaller one because it collects less light",
+        "Both must show exactly the same details",
+        "Neither telescope gathers light"
+      ],
+      "answer": 0,
+      "hint": "Astronomers use larger mirrors to collect more incoming light.",
+      "explanation": "A larger objective mirror generally gathers more light, which can help show faint objects. Magnification alone isn't everything."
+    },
+    {
+      "topic": "Telescopes",
+      "symbol": "🌕",
+      "prompt": "The Moon looks blurry through your telescope. What is a sensible first adjustment?",
+      "options": [
+        "Aim quickly at the Sun",
+        "Keep increasing magnification",
+        "Adjust the focus carefully",
+        "Shake the telescope until the image improves"
+      ],
+      "answer": 2,
+      "hint": "Think about how a camera makes a picture sharper.",
+      "explanation": "Focusing helps bring details into a sharp image. Higher magnification does not automatically fix blur. Never aim at the Sun."
+    }
+  ]
+}

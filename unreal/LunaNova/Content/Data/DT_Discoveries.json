@@ -1,0 +1,202 @@
+[
+  {
+    "Name": "E1_D1",
+    "EpisodeId": "E1",
+    "Title": "Find our Moon!",
+    "Fact": "The Moon is Earth's natural satellite. It orbits our planet.",
+    "SourceUrl": "https://science.nasa.gov/moon/moon-phases/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E1_D2",
+    "EpisodeId": "E1",
+    "Title": "Moon Shape Magic!",
+    "Fact": "Moon phases show different portions of its sunlit half. Earth's shadow causes eclipses, not normal phases.",
+    "SourceUrl": "https://science.nasa.gov/moon/moon-phases/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E1_D3",
+    "EpisodeId": "E1",
+    "Title": "The Moon's Secret Side!",
+    "Fact": "The Moon's far side faces away from Earth. It gets sunlight and darkness just like the near side.",
+    "SourceUrl": "https://science.nasa.gov/moon/moon-phases/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E1_D4",
+    "EpisodeId": "E1",
+    "Title": "Help Our Signal!",
+    "Fact": "A correctly positioned relay spacecraft can connect Earth with a rover on the Moon's far side.",
+    "SourceUrl": "https://science.nasa.gov/moon/moon-phases/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E1_D5",
+    "EpisodeId": "E1",
+    "Title": "The Big Space Reveal!",
+    "Fact": "The rover was behind the Moon, so Earth could not contact it directly. A suitable relay provides another path.",
+    "SourceUrl": "https://science.nasa.gov/moon/moon-phases/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E2_D1",
+    "EpisodeId": "E2",
+    "Title": "A star is blinking!",
+    "Fact": "Stars make their own light. Planets shine mostly by reflecting starlight.",
+    "SourceUrl": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E2_D2",
+    "EpisodeId": "E2",
+    "Title": "A tiny space shadow",
+    "Fact": "A planet passing in front of its star from our viewpoint can block a little starlight. That is called a transit.",
+    "SourceUrl": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E2_D3",
+    "EpisodeId": "E2",
+    "Title": "Read the light clues",
+    "Fact": "A light curve shows brightness over time. Transits can make small dips in a star's light curve.",
+    "SourceUrl": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E2_D4",
+    "EpisodeId": "E2",
+    "Title": "Did it happen again?",
+    "Fact": "Repeating dips can suggest an orbiting planet, but astronomers must also check other causes.",
+    "SourceUrl": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E2_D5",
+    "EpisodeId": "E2",
+    "Title": "The big discovery!",
+    "Fact": "An exoplanet is a planet beyond our solar system. Transit signals are clues to exoplanets, not proof by themselves.",
+    "SourceUrl": "https://science.nasa.gov/exoplanets/whats-a-transit/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E3_D1",
+    "EpisodeId": "E3",
+    "Title": "Connect the dots!",
+    "Fact": "People imagine pictures between stars. Astronomers use 88 named constellations with official sky boundaries. Our drawing is just a made-up pattern!",
+    "SourceUrl": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E3_D2",
+    "EpisodeId": "E3",
+    "Title": "Three stars in a row",
+    "Fact": "Orion's Belt is a well-known line of three bright stars inside the Orion constellation. It's an asterism, or recognizable star pattern.",
+    "SourceUrl": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E3_D3",
+    "EpisodeId": "E3",
+    "Title": "The Southern Cross",
+    "Fact": "The Southern Cross is a bright star pattern in the constellation Crux. It is best known in the Southern Hemisphere.",
+    "SourceUrl": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E3_D4",
+    "EpisodeId": "E3",
+    "Title": "A trick of distance",
+    "Fact": "A constellation's stars can be at very different distances from us. They may form a familiar pattern from Earth but a different one from elsewhere.",
+    "SourceUrl": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E3_D5",
+    "EpisodeId": "E3",
+    "Title": "The final sky clue",
+    "Fact": "The Big Dipper is an asterism within Ursa Major. Asterisms are recognizable star patterns; official constellations describe areas of the sky.",
+    "SourceUrl": "https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E4_D1",
+    "EpisodeId": "E4",
+    "Title": "Ready for the Star Party?",
+    "Fact": "Children should stargaze in a safe, familiar place with a trusted adult. You can enjoy this game indoors at any time.",
+    "SourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/check-your-sky-quality-with-orion/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E4_D2",
+    "EpisodeId": "E4",
+    "Title": "Turn Down the Glow!",
+    "Fact": "Light pollution brightens the sky and makes many faint stars harder to see. Our demo is simplified, not a real sky forecast.",
+    "SourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/check-your-sky-quality-with-orion/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E4_D3",
+    "EpisodeId": "E4",
+    "Title": "Stars Have Colors!",
+    "Fact": "Hot blue stars generally have higher surface temperatures than red stars. Color is one clue astronomers use to study stars.",
+    "SourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/check-your-sky-quality-with-orion/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E4_D4",
+    "EpisodeId": "E4",
+    "Title": "The Sky Time Machine",
+    "Fact": "Earth spins, so many stars appear to move across the night sky. Their actual paths depend on your location and the direction you look.",
+    "SourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/check-your-sky-quality-with-orion/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E4_D5",
+    "EpisodeId": "E4",
+    "Title": "My First Sky Journal",
+    "Fact": "Astronomers record observations to compare what they see. You can keep a drawing journal even without a telescope.",
+    "SourceUrl": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/check-your-sky-quality-with-orion/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E5_D1",
+    "EpisodeId": "E5",
+    "Title": "Build the Telescope!",
+    "Fact": "A simple telescope uses an objective lens or mirror to gather light, an eyepiece to view the image, and a mount for support.",
+    "SourceUrl": "https://science.nasa.gov/universe/telescopes-101/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E5_D2",
+    "EpisodeId": "E5",
+    "Title": "Lens or Mirror?",
+    "Fact": "Refracting telescopes use an objective lens; reflecting telescopes use an objective mirror. Both collect and focus light.",
+    "SourceUrl": "https://science.nasa.gov/universe/telescopes-101/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E5_D3",
+    "EpisodeId": "E5",
+    "Title": "The Fuzzy Moon!",
+    "Fact": "A telescope's focuser moves the eyepiece or detector to bring the image into focus. Sharpness is not the same.",
+    "SourceUrl": "https://science.nasa.gov/universe/telescopes-101/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E5_D4",
+    "EpisodeId": "E5",
+    "Title": "Collect More Starlight!",
+    "Fact": "A wider telescope objective generally collects more light, helping astronomers observe fainter objects. More magnification alone does not guarantee a better view.",
+    "SourceUrl": "https://science.nasa.gov/universe/telescopes-101/",
+    "AgeBand": "All"
+  },
+  {
+    "Name": "E5_D5",
+    "EpisodeId": "E5",
+    "Title": "Our First Moon Mission!",
+    "Fact": "A telescope gathers and focuses light. For this beginner adventure, observe the Moon at night; never aim a telescope at the Sun without specialized professional solar equipment and supervision.",
+    "SourceUrl": "https://science.nasa.gov/universe/telescopes-101/",
+    "AgeBand": "All"
+  }
+]

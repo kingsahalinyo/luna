@@ -1,0 +1,152 @@
+[
+  {
+    "Name": "Q1",
+    "Topic": "The Moon",
+    "Prompt": "Tonight the Moon looks like a thin crescent. What happened to the rest of its round shape?",
+    "Options": [
+      "It broke into smaller pieces",
+      "It is still round; we see only part of its sunlit half",
+      "The Sun made it flat",
+      "It moved inside Earth's shadow every night"
+    ],
+    "CorrectIndex": 1,
+    "Hint": "Think about which part of the Moon sunlight lights up from our viewpoint.",
+    "Explanation": "The Moon stays round. The phases happen because we see changing amounts of its sunlit half orbits Earth.",
+    "AgeBand": "Scientist"
+  },
+  {
+    "Name": "Q2",
+    "Topic": "The Moon",
+    "Prompt": "Nova is exploring the far side of the Moon. Can Nova ever have daylight there?",
+    "Options": [
+      "Yes, the far side gets sunlight too",
+      "No, the far side is always dark",
+      "Only if Earth turns on a lamp",
+      "No, the Moon blocks all sunlight"
+    ],
+    "CorrectIndex": 0,
+    "Hint": "The far side faces away from Earth—not always away from the Sun.",
+    "Explanation": "Both lunar hemispheres experience day and night. 'Far side' means facing away from Earth, not permanently dark.",
+    "AgeBand": "Scientist"
+  },
+  {
+    "Name": "Q3",
+    "Topic": "Exoplanets",
+    "Prompt": "Two planets cross the face of the same star. If everything else is similar, which one is likely to block more light?",
+    "Options": [
+      "The smaller planet",
+      "They must block exactly the same amount",
+      "The larger planet",
+      "Neither, because planets make their own light"
+    ],
+    "CorrectIndex": 2,
+    "Hint": "Imagine two round stickers of different sizes covering the same flashlight.",
+    "Explanation": "A larger planet generally covers more of the same star's visible disk, so it can create a deeper transit dip.",
+    "AgeBand": "Scientist"
+  },
+  {
+    "Name": "Q4",
+    "Topic": "Exoplanets",
+    "Prompt": "A telescope sees one dip in a star's brightness. What should a careful scientist conclude?",
+    "Options": [
+      "A new planet is definitely confirmed",
+      "The telescope must be broken",
+      "All stars have planets",
+      "The dip is a clue, and other causes must be checked"
+    ],
+    "CorrectIndex": 3,
+    "Hint": "Good scientists check more than one explanation.",
+    "Explanation": "A brightness dip can have different causes. Astronomers gather more observations before confirming an exoplanet.",
+    "AgeBand": "Scientist"
+  },
+  {
+    "Name": "Q5",
+    "Topic": "Constellations",
+    "Prompt": "Why could the same group of stars look like a different shape from somewhere else in space?",
+    "Options": [
+      "Stars are at different distances, so the viewing angle changes",
+      "Stars are painted on one flat ceiling",
+      "Every star immediately changes its name",
+      "The stars stop giving off light"
+    ],
+    "CorrectIndex": 0,
+    "Hint": "Think about how nearby and faraway objects line up from different places.",
+    "Explanation": "The stars in a pattern are not all at the same distance. Changing viewpoint changes their apparent arrangement.",
+    "AgeBand": "Scientist"
+  },
+  {
+    "Name": "Q6",
+    "Topic": "Constellations",
+    "Prompt": "Two friends look at the sky from very different places on Earth. Must they see exactly the same star patterns?",
+    "Options": [
+      "Yes, every place has the same view",
+      "Yes, if they stand on tiptoes",
+      "No, location and time affect which stars are visible",
+      "No, because some stars disappear when nobody looks"
+    ],
+    "CorrectIndex": 2,
+    "Hint": "The Earth is round and different parts of it face different directions.",
+    "Explanation": "Which constellations are visible depends on where and when you observe. Some northern or southern sky patterns are not visible from every location.",
+    "AgeBand": "Scientist"
+  },
+  {
+    "Name": "Q7",
+    "Topic": "Stargazing",
+    "Prompt": "A town reduces unnecessary bright outdoor lighting but keeps paths safe. Why might more faint stars become visible?",
+    "Options": [
+      "Stars suddenly move closer",
+      "Less skyglow makes faint starlight easier to see",
+      "The Moon grows larger",
+      "Earth starts turning faster"
+    ],
+    "CorrectIndex": 1,
+    "Hint": "Consider whether light from buildings can brighten the night sky.",
+    "Explanation": "Light pollution brightens the night sky, hiding faint stars. Thoughtful lighting can help reveal them while preserving safety.",
+    "AgeBand": "Scientist"
+  },
+  {
+    "Name": "Q8",
+    "Topic": "Stargazing",
+    "Prompt": "Many stars appear to move across the night sky while you stand still. What is a main reason?",
+    "Options": [
+      "All the stars race around Earth each night",
+      "Earth stops moving at sunset",
+      "The stars are falling toward you",
+      "Earth rotates, changing the direction we face"
+    ],
+    "CorrectIndex": 3,
+    "Hint": "What is our planet doing even when you feel still?",
+    "Explanation": "Earth rotates, so many celestial objects appear to shift across the sky. The exact motion depends on the observer's location.",
+    "AgeBand": "Scientist"
+  },
+  {
+    "Name": "Q9",
+    "Topic": "Telescopes",
+    "Prompt": "Two telescopes have the same magnification, but one has a much larger mirror. Which can usually reveal fainter objects?",
+    "Options": [
+      "The one with the larger mirror because it collects more light",
+      "The smaller one because it collects less light",
+      "Both must show exactly the same details",
+      "Neither telescope gathers light"
+    ],
+    "CorrectIndex": 0,
+    "Hint": "Astronomers use larger mirrors to collect more incoming light.",
+    "Explanation": "A larger objective mirror generally gathers more light, which can help show faint objects. Magnification alone isn't everything.",
+    "AgeBand": "Scientist"
+  },
+  {
+    "Name": "Q10",
+    "Topic": "Telescopes",
+    "Prompt": "The Moon looks blurry through your telescope. What is a sensible first adjustment?",
+    "Options": [
+      "Aim quickly at the Sun",
+      "Keep increasing magnification",
+      "Adjust the focus carefully",
+      "Shake the telescope until the image improves"
+    ],
+    "CorrectIndex": 2,
+    "Hint": "Think about how a camera makes a picture sharper.",
+    "Explanation": "Focusing helps bring details into a sharp image. Higher magnification does not automatically fix blur. Never aim at the Sun.",
+    "AgeBand": "Scientist"
+  }
+]
