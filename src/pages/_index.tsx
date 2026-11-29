@@ -6,7 +6,8 @@ import {Link} from "react-router-dom";
 import {Button} from "../components/Button";
 import {MoonOrbitLab} from "../components/MoonOrbitLab";
 import {FarSideLab} from "../components/FarSideLab";
-import {RelayChallenge,MoonRevealChallenge,ComicScene} from "../components/MoonMiniGames";
+import {RelayLab} from "../components/RelayLab";
+import {MoonRevealChallenge,ComicScene} from "../components/MoonMiniGames";
 import {StarCelebration} from "../components/SpaceStoryScenes";
 import {ArrowLeft, ArrowRight, BookOpen, Check, CircleHelp, Home, Lightbulb, Moon, Printer, RotateCcw, Rocket, Sparkles, Star, Volume2, VolumeX, WandSparkles, Play, ShieldCheck, Heart, Sun, Satellite, RadioTower, Telescope, ChevronRight, GraduationCap, X, Speaker} from "lucide-react";
 import s from "./_index.module.css";
@@ -70,10 +71,10 @@ const missions=[
   {
     title:"Help Our Signal!",label:"Fix the connection!",narrator:"cosmo" as FriendName,
     story:"Uh-oh! The Moon is in the way of Earth's radio messages to Nova. Can you make a signal bridge?",
-    prompt:"Place a relay spacecraft where radio can travel to Earth and Nova.",
+    prompt:"Test the straight path, then park a relay spacecraft where Earth and Nova can both see it.",
     choices:[{id:"direct",name:"Straight through the Moon",note:"A direct radio signal",icon:"📻"},{id:"relay",name:"A relay spacecraft",note:"A space messenger",icon:"🛰️"},{id:"torch",name:"A super-bright flashlight",note:"Shine from Earth",icon:"🔦"}],
     correct:"relay",
-    hint:"Think of a messenger that can see both Earth and Nova.",
+    hint:"Radio travels in straight lines. Put the relay somewhere you could draw a straight line to Earth AND to Nova without touching the Moon.",
     wrong:"Oh, the Moon still gets in the way! Try a space messenger.",
     solved:"Beep beep! A space relay passes the message to Nova. It works!",
     fact:"A correctly positioned relay spacecraft can connect Earth with a rover on the Moon's far side.",
@@ -213,7 +214,7 @@ export default function LunaAndNova(){
             {stage===0&&<div className={s.planetScene}><span className={s.planetSpark1}>✦</span><span className={s.planetSpark2}>✧</span><Button variant="ghost" className={s.sunPlanet} onClick={()=>choose("sun")} disabled={solved} aria-label="Select the Sun">☀️</Button><Button variant="ghost" className={s.earthPlanet} onClick={()=>choose("earth")} disabled={solved} aria-label="Select the Earth">🌍</Button><Button variant="ghost" className={s.moonPlanet} onClick={()=>choose("moon")} disabled={solved} aria-label="Select the Moon">🌙</Button><small>Tap the space objects to find the Moon!</small></div>}
             {stage===1&&<MoonOrbitLab key="moon-phase" solved={solved} onSolve={()=>choose("light")} onTry={()=>{playGameSound(false)}}/>}
             {stage===2&&<FarSideLab key="moon-far" solved={solved} onSolve={()=>choose("far")} onTry={()=>{playGameSound(false)}}/>}
-            {stage===3&&<RelayChallenge key="moon-relay" solved={solved} onSolve={()=>choose("relay")} onTry={()=>{playGameSound(false)}}/>}
+            {stage===3&&<RelayLab key="moon-relay" solved={solved} onSolve={()=>choose("relay")} onTry={()=>{playGameSound(false)}}/>}
             {stage===4&&<MoonRevealChallenge key="moon-report" solved={solved} onSolve={()=>choose("answer")} onTry={()=>{playGameSound(false)}}/>}
           </div>
 
