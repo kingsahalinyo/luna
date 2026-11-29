@@ -7,6 +7,7 @@ import {Button} from "../components/Button";
 import {MoonOrbitLab} from "../components/MoonOrbitLab";
 import {FarSideLab} from "../components/FarSideLab";
 import {RelayLab} from "../components/RelayLab";
+import {MoonSpotLab} from "../components/MoonSpotLab";
 import {ReportLab} from "../components/ReportLab";
 import {ComicScene} from "../components/MoonMiniGames";
 import {StarCelebration} from "../components/SpaceStoryScenes";
@@ -36,10 +37,10 @@ const missions=[
   {
     title:"Find our Moon!", label:"Look up!", narrator:"luna" as FriendName,
     story:"Nova was exploring the Moon. First, can you point to the Moon for me?",
-    prompt:"Tap the Moon!",
+    prompt:"Spot the Moon in the evening sky, put it on its path, then test where moonlight comes from.",
     choices:[{id:"moon",name:"The Moon",note:"Earth's space buddy",icon:"🌙"},{id:"earth",name:"Earth",note:"Our home planet",icon:"🌍"},{id:"sun",name:"The Sun",note:"Our very own star",icon:"☀️"}],
     correct:"moon",
-    hint:"It's the rocky world that travels around Earth.",
+    hint:"The Moon is the biggest, brightest shape in the evening sky. It doesn't make its own light.",
     wrong:"That's another space object! Try spotting Earth's moon.",
     solved:"Moon spotted! 🌙 It travels around Earth. You're an amazing detective!",
     fact:"The Moon is Earth's natural satellite. It orbits our planet.",
@@ -212,14 +213,13 @@ export default function LunaAndNova(){
           
           <div className={s.prompt}><Star size={23} fill="currentColor"/><h2>{active.prompt}</h2></div>
           <div className={s.playVisual}>
-            {stage===0&&<div className={s.planetScene}><span className={s.planetSpark1}>✦</span><span className={s.planetSpark2}>✧</span><Button variant="ghost" className={s.sunPlanet} onClick={()=>choose("sun")} disabled={solved} aria-label="Select the Sun">☀️</Button><Button variant="ghost" className={s.earthPlanet} onClick={()=>choose("earth")} disabled={solved} aria-label="Select the Earth">🌍</Button><Button variant="ghost" className={s.moonPlanet} onClick={()=>choose("moon")} disabled={solved} aria-label="Select the Moon">🌙</Button><small>Tap the space objects to find the Moon!</small></div>}
+            {stage===0&&<MoonSpotLab key="moon-spot" solved={solved} onSolve={()=>choose("moon")} onTry={()=>{playGameSound(false)}}/>}
             {stage===1&&<MoonOrbitLab key="moon-phase" solved={solved} onSolve={()=>choose("light")} onTry={()=>{playGameSound(false)}}/>}
             {stage===2&&<FarSideLab key="moon-far" solved={solved} onSolve={()=>choose("far")} onTry={()=>{playGameSound(false)}}/>}
             {stage===3&&<RelayLab key="moon-relay" solved={solved} onSolve={()=>choose("relay")} onTry={()=>{playGameSound(false)}}/>}
             {stage===4&&<ReportLab key="moon-report" solved={solved} onSolve={()=>choose("answer")} onTry={()=>{playGameSound(false)}}/>}
           </div>
 
-          {stage===0&&<div className={s.tapReminder}>👆 Tap the Moon in the picture above to unlock your first star!</div>}
           {wrong&&<div className={s.tryAgain} role="alert">💜 No worries! Great detectives try again.</div>}
           {solved&&<StarCelebration key={"moon-reward-"+stage} friend={stage===1?"orbit":stage===3?"cosmo":"luna"} message={active.badge+" — "+active.fact}/>}
           <div className={s.gameActions}>{!solved?<><Button variant="outline" onClick={()=>setHint(v=>!v)}><Lightbulb size={18}/>{hint?"Hide hint":"Need a little hint?"}</Button>{hint&&<div className={s.hint}>💡 {active.hint}</div>}</>:<Button size="lg" className={s.nextCTA} onClick={advance}>{stage===4?"Hooray! See my badge!":"On to the next clue!"}<ArrowRight size={20}/></Button>}</div>
