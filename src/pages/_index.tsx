@@ -5,7 +5,8 @@ import React, {useEffect, useState} from "react";
 import {Link} from "react-router-dom";
 import {Button} from "../components/Button";
 import {MoonOrbitLab} from "../components/MoonOrbitLab";
-import {FarSideChallenge,RelayChallenge,MoonRevealChallenge,ComicScene} from "../components/MoonMiniGames";
+import {FarSideLab} from "../components/FarSideLab";
+import {RelayChallenge,MoonRevealChallenge,ComicScene} from "../components/MoonMiniGames";
 import {StarCelebration} from "../components/SpaceStoryScenes";
 import {ArrowLeft, ArrowRight, BookOpen, Check, CircleHelp, Home, Lightbulb, Moon, Printer, RotateCcw, Rocket, Sparkles, Star, Volume2, VolumeX, WandSparkles, Play, ShieldCheck, Heart, Sun, Satellite, RadioTower, Telescope, ChevronRight, GraduationCap, X, Speaker} from "lucide-react";
 import s from "./_index.module.css";
@@ -57,10 +58,10 @@ const missions=[
   {
     title:"The Moon's Secret Side!",label:"Look around!",narrator:"luna" as FriendName,
     story:"Orbit found Nova's tracks. They lead around the Moon. Which side has Nova reached?",
-    prompt:"Fly your camera around the Moon and scan the far side.",
+    prompt:"Find out how the Moon spins, then check if Nova's side is really dark.",
     choices:[{id:"near",name:"Near side",note:"Mostly faces Earth",icon:"🌎"},{id:"far",name:"Far side",note:"Faces away from Earth",icon:"🌕"}],
     correct:"far",
-    hint:"The far side is the part we can't normally see from Earth.",
+    hint:"Watch the blue dot. It marks the Moon's face. Which spin keeps it pointing at Earth for the whole trip?",
     wrong:"That's the side that faces Earth! Let's look behind the Moon.",
     solved:"Found the clue! Nova has reached the far side. It still gets sunshine!",
     fact:"The Moon's far side faces away from Earth. It gets sunlight and darkness just like the near side.",
@@ -211,7 +212,7 @@ export default function LunaAndNova(){
           <div className={s.playVisual}>
             {stage===0&&<div className={s.planetScene}><span className={s.planetSpark1}>✦</span><span className={s.planetSpark2}>✧</span><Button variant="ghost" className={s.sunPlanet} onClick={()=>choose("sun")} disabled={solved} aria-label="Select the Sun">☀️</Button><Button variant="ghost" className={s.earthPlanet} onClick={()=>choose("earth")} disabled={solved} aria-label="Select the Earth">🌍</Button><Button variant="ghost" className={s.moonPlanet} onClick={()=>choose("moon")} disabled={solved} aria-label="Select the Moon">🌙</Button><small>Tap the space objects to find the Moon!</small></div>}
             {stage===1&&<MoonOrbitLab key="moon-phase" solved={solved} onSolve={()=>choose("light")} onTry={()=>{playGameSound(false)}}/>}
-            {stage===2&&<FarSideChallenge key="moon-far" solved={solved} onSolve={()=>choose("far")} onTry={()=>{playGameSound(false)}}/>}
+            {stage===2&&<FarSideLab key="moon-far" solved={solved} onSolve={()=>choose("far")} onTry={()=>{playGameSound(false)}}/>}
             {stage===3&&<RelayChallenge key="moon-relay" solved={solved} onSolve={()=>choose("relay")} onTry={()=>{playGameSound(false)}}/>}
             {stage===4&&<MoonRevealChallenge key="moon-report" solved={solved} onSolve={()=>choose("answer")} onTry={()=>{playGameSound(false)}}/>}
           </div>

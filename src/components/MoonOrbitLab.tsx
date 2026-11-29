@@ -179,8 +179,8 @@ export function MoonOrbitLab({ solved, onSolve, onTry }: { solved: boolean; onSo
             {/* sunlight from the left */}
             {[60, 120, 180, 240, 300].map(y => (
               <g key={y} className={s.ray}>
-                <line x1="4" y1={y} x2="34" y2={y} />
-                <path d={`M34,${y - 5} L42,${y} L34,${y + 5}`} />
+                <line x1="4" y1={y} x2="24" y2={y} />
+                <path d={`M24,${y - 5} L32,${y} L24,${y + 5}`} />
               </g>
             ))}
             <text x="8" y="26" className={s.sunLabel}>☀ Sunlight</text>
