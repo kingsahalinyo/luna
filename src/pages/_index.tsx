@@ -7,7 +7,8 @@ import {Button} from "../components/Button";
 import {MoonOrbitLab} from "../components/MoonOrbitLab";
 import {FarSideLab} from "../components/FarSideLab";
 import {RelayLab} from "../components/RelayLab";
-import {MoonRevealChallenge,ComicScene} from "../components/MoonMiniGames";
+import {ReportLab} from "../components/ReportLab";
+import {ComicScene} from "../components/MoonMiniGames";
 import {StarCelebration} from "../components/SpaceStoryScenes";
 import {ArrowLeft, ArrowRight, BookOpen, Check, CircleHelp, Home, Lightbulb, Moon, Printer, RotateCcw, Rocket, Sparkles, Star, Volume2, VolumeX, WandSparkles, Play, ShieldCheck, Heart, Sun, Satellite, RadioTower, Telescope, ChevronRight, GraduationCap, X, Speaker} from "lucide-react";
 import s from "./_index.module.css";
@@ -83,10 +84,10 @@ const missions=[
   {
     title:"The Big Space Reveal!",label:"Mystery solved!",narrator:"luna" as FriendName,
     story:"All our clues fit! What really happened to Nova? It's time to tell Captain Cosmo.",
-    prompt:"Build the true science explanation using the clue tiles.",
+    prompt:"Bust today's myths, then write your detective report with real evidence.",
     choices:[{id:"hide",name:"Nova was hiding",note:"A game of space hide-and-seek",icon:"🙈"},{id:"cold",name:"The Moon turned off every radio",note:"Because it became cold",icon:"❄️"},{id:"answer",name:"The Moon blocked the signal",note:"A relay helps us reach Nova",icon:"✨"}],
     correct:"answer",
-    hint:"Remember the far side and the clever signal bridge!",
+    hint:"Think back to your experiments: what happened when you sent a message straight at Nova?",
     wrong:"It's a mystery, but not magic! Think about where Nova drove.",
     solved:"HOORAY! Nova is safe. The Moon blocked the direct signal, and your relay helped us reconnect!",
     fact:"The rover was behind the Moon, so Earth could not contact it directly. A suitable relay provides another path.",
@@ -215,7 +216,7 @@ export default function LunaAndNova(){
             {stage===1&&<MoonOrbitLab key="moon-phase" solved={solved} onSolve={()=>choose("light")} onTry={()=>{playGameSound(false)}}/>}
             {stage===2&&<FarSideLab key="moon-far" solved={solved} onSolve={()=>choose("far")} onTry={()=>{playGameSound(false)}}/>}
             {stage===3&&<RelayLab key="moon-relay" solved={solved} onSolve={()=>choose("relay")} onTry={()=>{playGameSound(false)}}/>}
-            {stage===4&&<MoonRevealChallenge key="moon-report" solved={solved} onSolve={()=>choose("answer")} onTry={()=>{playGameSound(false)}}/>}
+            {stage===4&&<ReportLab key="moon-report" solved={solved} onSolve={()=>choose("answer")} onTry={()=>{playGameSound(false)}}/>}
           </div>
 
           {stage===0&&<div className={s.tapReminder}>👆 Tap the Moon in the picture above to unlock your first star!</div>}
