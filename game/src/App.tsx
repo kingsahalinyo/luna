@@ -34,6 +34,14 @@ function useStageScale() {
   return scale;
 }
 
+function safePush() {
+  try {
+    window.history.pushState(null, "");
+  } catch {
+    /* some embedded viewers block history changes */
+  }
+}
+
 export function App() {
   const save = useSave();
   const scale = useStageScale();
@@ -54,9 +62,9 @@ export function App() {
         if (s.name === "parents") return s.back;
         return { name: "title" };
       });
-      window.history.pushState(null, "");
+      safePush();
     };
-    window.history.pushState(null, "");
+    safePush();
     window.addEventListener("popstate", onBack);
     return () => window.removeEventListener("popstate", onBack);
   }, []);

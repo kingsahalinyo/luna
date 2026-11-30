@@ -44,6 +44,7 @@ function Gate({ onPass, onBack }: { onPass: () => void; onBack: () => void }) {
 
 export function Parents({ onBack }: { onBack: () => void }) {
   const [passed, setPassed] = useState(false);
+  const [confirmId, setConfirmId] = useState<string | null>(null);
   const save = useSave();
   if (!passed) return <Gate onPass={() => setPassed(true)} onBack={onBack} />;
   const s = save.settings;
@@ -101,10 +102,13 @@ export function Parents({ onBack }: { onBack: () => void }) {
                   <button
                     className="btn btn-ghost small-btn"
                     onClick={() => {
-                      if (window.confirm(`Delete ${p.name} and all their progress?`)) deleteProfile(p.id);
+                      if (confirmId === p.id) {
+                        deleteProfile(p.id);
+                        setConfirmId(null);
+                      } else setConfirmId(p.id);
                     }}
                   >
-                    Delete
+                    {confirmId === p.id ? `Tap again to delete ${p.name}` : "Delete"}
                   </button>
                 </div>
                 <p className="small">Learned so far:</p>
