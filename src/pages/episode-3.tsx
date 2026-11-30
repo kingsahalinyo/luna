@@ -9,6 +9,7 @@ import {ArrowLeft,ArrowRight,BookOpen,Check,Lightbulb,Printer,RotateCcw,Rocket,P
 import {StarCelebration,ConstellationComicScene} from "../components/SpaceStoryScenes";
 import s from "./episode-3.module.css";
 import {playGameSound,playGameEffect} from "../helpers/gameAudio";
+import {StarArtistLab,BeltHopLab,SouthCrossLab,DistanceLab,AtlasLab} from "../components/ConstellationLabs";
 type Character="luna"|"nova"|"orbit"|"cosmo";
 type Page="intro"|"play"|"done";
 type StarDot={id:string;x:number;y:number;size?:number;hint?:string};
@@ -22,24 +23,24 @@ const art={
 };
 const clues=[
  {name:"Connect the dots!",short:"PATTERNS",tag:"⭐ Clue 1 · Sparkle sketch",speaker:"orbit" as Character,
- line:"Oh no! My sky map turned into floating dots! Tap stars 1, 2, 3 and 4 to draw a pretend star picture.",
- task:"Connect the numbered stars to make Orbit's own star pattern.",hint:"Start with 1. Follow the numbers all the way to 4!",
+ line:"Oh no! My sky map turned into floating dots! Let's draw our own star pictures.",
+ task:"Draw your own star picture, then see what people around the world saw in the same stars.",hint:"Tap one star, then another, to draw a line. After three lines, try the picture buttons.",
  fact:"People imagine pictures between stars. Astronomers use 88 named constellations with official sky boundaries. Our drawing is just a made-up pattern!",award:"Star Artist"},
  {name:"Three stars in a row",short:"ORION",tag:"✨ Clue 2 · Orion's Belt",speaker:"luna" as Character,
  line:"Captain Cosmo says three bright stars sit in a nearly straight row inside Orion. Can you spot the Belt among the extra stars?",
- task:"Tap the three stars that make Orion's Belt.",hint:"Find three stars lined up diagonally, close to the center.",
+ task:"Find Orion's Belt in the real sky, then use it to hop to two famous stars.",hint:"The Belt is three stars, close together, in a straight row near the middle of Orion.",
  fact:"Orion's Belt is a well-known line of three bright stars inside the Orion constellation. It's an asterism, or recognizable star pattern.",award:"Belt Finder"},
  {name:"The Southern Cross",short:"CRUX",tag:"🌟 Clue 3 · A sky compass",speaker:"nova" as Character,
- line:"Beep-beep! Our next map is for the Southern Cross. Find the four bright stars that form a cross in this simplified sky sketch!",
- task:"Tap the four stars of the cross.",hint:"Look for a tall top-to-bottom line, with a shorter left-to-right line.",
+ line:"Beep-beep! Sailors in the south used the Southern Cross to find their way. Let's learn their trick!",
+ task:"Find the real Southern Cross, then use it to find south.",hint:"The real cross is small, with two very bright Pointer stars next to it. Stretch its long arm about 4 and a half times.",
  fact:"The Southern Cross is a bright star pattern in the constellation Crux. It is best known in the Southern Hemisphere.",award:"Cross Explorer"},
  {name:"A trick of distance",short:"DISTANCE",tag:"🔭 Clue 4 · Change your view",speaker:"cosmo" as Character,
- line:"Stars can look close together in our sky even when they're far apart in space. Move our pretend spacecraft and watch the pattern change!",
- task:"Move the view slider to see the pattern from a different angle.",hint:"Move the slider almost all the way to the right to see a new viewpoint.",
+ line:"Stars can look close together in our sky even when they're far apart in space. Let's fly round the Big Dipper and see!",
+ task:"Predict, then fly round to the side and find the nearest and furthest Big Dipper stars.",hint:"Slide all the way to the side view. The distance ruler shows how far each star is.",
  fact:"A constellation's stars can be at very different distances from us. They may form a familiar pattern from Earth but a different one from elsewhere.",award:"Space Perspective"},
  {name:"The final sky clue",short:"ATLAS",tag:"🗺️ Clue 5 · The lost atlas",speaker:"luna" as Character,
- line:"The map is nearly fixed! Which little star picture is the Big Dipper? Then let's discover why it has a special name.",
- task:"Find the Big Dipper, then tell Orbit if it is a whole constellation.",hint:"The Big Dipper looks like a bowl with a bent handle. It is part of Ursa Major, not an entire constellation.",
+ line:"The map is nearly fixed! Let's put the right labels back on our sky atlas.",
+ task:"Sort each star group: official constellation or asterism?",hint:"Constellations are official areas of the sky. Asterisms are smaller patterns inside or across them.",
  fact:"The Big Dipper is an asterism within Ursa Major. Asterisms are recognizable star patterns; official constellations describe areas of the sky.",award:"Constellation Detective"}
 ] as const;
 const icons=["🌠","🏹","🌌","🔭","🗺️"];
@@ -124,12 +125,13 @@ export default function EpisodeThree(){
   <div className={s.columns}><section className={s.game}><span className={s.chapter}>{clue.tag}</span><h1>{clue.name}</h1><Button variant="outline" className={s.cartoonBtn} onClick={()=>setComicOpen(true)}><Play size={16}/> View story moment</Button><Narrator who={solved?"luna":clue.speaker} text={commentary}/>
    <div className={s.prompt}><Sparkles size={20}/><h2>{clue.task}</h2></div>
    <div className={s.visual}>
-    {(stage===0||stage===1||stage===2)&&<SkyCanvas key={stage} label={stage===0?"Draw your own numbered four-star pattern":stage===1?"Find Orion's three Belt stars":"Find the four bright stars of the Southern Cross"} stars={stage===0?kiteStars:stage===1?beltStars:cruxStars} active={active} links={stage===0?active:stage===1?(active.length===3?["belt1","belt2","belt3"]:[]):stage===2&&active.length===4?["top","bottom","break","left","right"]:[]} onTap={solved?undefined:tapSky} showIds={stage===0}/>}
-    {stage===3&&<div className={s.distanceLab}><Perspective value={viewAngle}/><div className={s.sliderPanel}><div><strong>🛸 MOVE YOUR VIEWPOINT</strong><small>{viewAngle}% of the journey</small></div><Slider min={0} max={100} step={1} value={[viewAngle]} onValueChange={v=>{const n=v[0]||0;setViewAngle(n);if(n>=80)setVisitedAngle(true)}} disabled={solved} aria-label="Change the viewpoint of the four stars"/><p>{visitedAngle?"✨ Amazing! From this new place, the star pattern looks different.":"Slide to see how the same stars form a different picture."}</p></div></div>}
-    {stage===4&&<div className={s.finalPuzzle}>{!dipperFound?<><strong>Which is the Big Dipper?</strong><p>Find the little 'bowl and handle' picture.</p><div className={s.patternOptions}>{(["orion","dipper","crux"] as const).map((kind,i)=><Button variant="outline" onClick={()=>{if(kind==="dipper"){setDipperFound(true);setMessage("Yes! Now find out what kind of pattern it is.")}else wrong("Not quite! The Big Dipper has a bowl and a long handle.")}} key={kind} className={s.patternChoice}><MiniPattern kind={kind}/><small>STAR MAP {String.fromCharCode(65+i)}</small></Button>)}</div></>:<><div className={s.asterismTitle}>🌟 You found the Big Dipper!</div><strong>Is the Big Dipper a whole official constellation?</strong><div className={s.finalOptions}><Button variant="outline" disabled={solved} onClick={()=>wrong("Close! The Big Dipper is a pattern within a larger constellation called Ursa Major.")}>Yes, it's a whole constellation</Button><Button disabled={solved} onClick={correct}>No! It's an asterism inside Ursa Major</Button></div></>}</div>}
+    {stage===0&&<StarArtistLab key="ep3-0" solved={solved} onSolve={correct} onTry={()=>playGameSound(false)}/>}
+    {stage===1&&<BeltHopLab key="ep3-1" solved={solved} onSolve={correct} onTry={()=>playGameSound(false)}/>}
+    {stage===2&&<SouthCrossLab key="ep3-2" solved={solved} onSolve={correct} onTry={()=>playGameSound(false)}/>}
+    {stage===3&&<DistanceLab key="ep3-3" solved={solved} onSolve={correct} onTry={()=>playGameSound(false)}/>}
+    {stage===4&&<AtlasLab key="ep3-4" solved={solved} onSolve={correct} onTry={()=>playGameSound(false)}/>}
    </div>
 
-   {stage===3&&!solved&&<Button className={s.action} disabled={!visitedAngle} onClick={correct}><Check size={18}/> Record my new viewpoint</Button>}
    {message&&!solved&&<div role="status" className={s.feedback}>{message}</div>}
    {solved&&<StarCelebration key={"constellation-reward-"+stage} friend={clue.speaker} message={clue.award+" — "+clue.fact}/>}
    <div className={s.actions}>{solved?<Button size="lg" className={s.action} onClick={next}>{stage===4?"Get my constellation award!":"On to the next sky clue!"}<ArrowRight size={19}/></Button>:<><Button variant="outline" onClick={()=>setHint(h=>!h)}><Lightbulb size={17}/>{hint?"Hide hint":"Need a hint?"}</Button>{hint&&<div className={s.hint}>💡 {clue.hint}</div>}</>}</div>
