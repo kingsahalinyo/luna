@@ -1,0 +1,88 @@
+
+.phaseWrap,.farWrap,.relayWrap,.recapWrap{background:linear-gradient(150deg,#8883dc,#6251b0);color:#fff;padding:20px;border-radius:20px;min-height:284px;position:relative;isolation:isolate}
+.missionTitle{font:900 12px var(--font-family-base);letter-spacing:.09em;color:#fff5b7;text-align:center}
+.missionSub{text-align:center;font:800 13px/1.5 var(--font-family-base);max-width:510px;margin:10px auto 14px;color:#f3ecff}
+.missionSub strong{color:#fff0a3}
+.phaseSlots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:11px 0 14px}
+.phaseSlot{height:93px;border:2px dashed #ffffff70;background:#ffffff20;border-radius:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-width:0}
+.phaseSlot>span{font:800 28px var(--font-family-display);color:#fffbd3}
+.phaseSlot small{font:900 10px var(--font-family-base);color:#fff;line-height:1.25;text-align:center}
+.slotFilled{background:#e7f8e6d9;border-color:#a5f3a1}
+.slotFilled small{color:#51459a}.slotFilled>span{font-size:28px;color:#55438d}
+.phaseChoices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.phaseChip{height:99px!important;border-radius:15px!important;display:flex!important;flex-direction:column!important;justify-content:center!important;gap:5px!important;align-items:center!important;padding:7px 4px!important;white-space:normal!important;background:#fffef4!important;border:2px solid #f4dbff!important;color:#5941a8!important;box-shadow:0 4px 0 #4f3b9270!important}
+.phaseChip>span{font-size:35px}.phaseChip strong{font:900 11px/1.15 var(--font-family-base);text-align:center}
+.phaseChip:disabled{opacity:.45!important;box-shadow:none!important}.badChoice{border-color:#ffada7!important;background:#ffebe8!important}
+.caption{font:800 12px/1.5 var(--font-family-base);text-align:center;color:#fff8d4;padding:11px 4px 3px}
+.phaseWrap>button{color:#fff!important;font-weight:800!important}
+.farSky{height:255px;position:relative;border-radius:19px;background:radial-gradient(ellipse at 50% 48%,#7f96df,#3e2d88);overflow:hidden;margin:13px 0 16px}
+.farGlow{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:205px;width:205px;background:#d7c9e657;border-radius:50%;filter:blur(30px)}
+.spinMoon{position:absolute!important;width:151px!important;height:151px!important;min-width:151px!important;min-height:151px!important;top:29px;left:calc(50% - 75px);border-radius:50%!important;background:radial-gradient(circle at 27% 24%,#f6f5e9,#a6a3bf 60%,#766c96)!important;box-shadow:inset -20px -13px 26px #5d537d9f,0 13px 24px #25196a90!important;border:0!important;transition:transform .65s ease!important;transform-style:preserve-3d}
+.spinMoon:hover:not(:disabled){box-shadow:0 0 25px #fff7c0!important}
+.moonBack{transform:rotateY(180deg)!important;background:radial-gradient(circle at 23% 30%,#d5d8dd,#aba6c0 54%,#76718d)!important}
+.moonCrater,.moonCraterTwo{position:absolute;border-radius:50%;background:#9193b53b;border:3px solid #8e90ad66;width:32px;height:32px;top:26px;left:25px}
+.moonCraterTwo{width:50px;height:50px;top:83px;left:75px}
+.littleRover{position:absolute;top:49px;left:41px;transform:rotateY(180deg);font-size:42px}
+.earthLabel{position:absolute;left:17px;top:20px;font-size:27px;display:flex;flex-direction:column;gap:4px;align-items:center;z-index:1}
+.earthLabel small{font-size:9px;font-weight:900;color:#fff}
+.farScreen{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:#ffffffdb;padding:6px 11px;border-radius:12px;font:900 11px var(--font-family-base);white-space:nowrap;color:#594395}
+.farSprinkles{position:absolute;right:10px;top:14px;letter-spacing:9px;color:#ffe5a4;font-size:19px}
+.farControls{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}.farControls button{font-weight:900!important;min-height:44px!important}
+.farControls button:first-child{background:#ffffffed!important;color:#6849a3!important}
+.farControls button:last-child{background:#ffe09a!important;color:#55409b!important;border:0!important}
+.relaySpace{height:234px;border-radius:20px;overflow:hidden;margin:13px 0;background:radial-gradient(circle at center,#838fe6,#403487);position:relative;display:flex;justify-content:space-around;align-items:center}
+.earthNode,.moonNode,.roverNode{z-index:2;display:flex;align-items:center;flex-direction:column;font-size:49px;gap:3px}
+.moonNode{font-size:73px}.earthNode small,.moonNode small,.roverNode small{font:900 9px var(--font-family-base);color:#fff;text-align:center;max-width:96px}
+.relayArc{position:absolute;left:17%;top:26%;height:95px;width:69%;border-top:4px dashed #ffbebc;transform:rotate(0deg);border-radius:50%;transition:border-color .3s}
+.connected{border-color:#dbffa6;animation:signalFlash 1.3s ease-in-out infinite}
+.relaySatellite{position:absolute;top:7px;left:calc(50% - 18px);font-size:36px;filter:grayscale(.5);opacity:.5}
+.satelliteCorrect{filter:none;opacity:1;animation:floatSatellite 2s ease-in-out infinite}
+.relayOptions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.relayOptions button{height:auto!important;min-height:108px!important;display:flex!important;flex-direction:column!important;align-items:center!important;text-align:center!important;justify-content:center!important;gap:4px!important;padding:8px 4px!important;border-radius:16px!important;white-space:normal!important;background:#fffefa!important;color:#5948a0!important;border:2px solid #edddf4!important}
+.relayOptions button>span{font-size:26px}.relayOptions button strong{font:900 12px/1.16 var(--font-family-base)}.relayOptions button small{font:800 10px/1.2 var(--font-family-base);color:#9380ad}
+.relayOptions .incorrect{background:#ffdedc!important;border-color:#feaaa8!important}.relayOptions .correct{background:#ddffdc!important;border-color:#acf1a6!important}
+.recapSlots{display:flex;flex-direction:column;gap:9px;margin:21px 0 16px}
+.recapSlot{background:#ffffffee;border:2px dashed #c9b2ef;border-radius:14px;min-height:53px;display:flex;align-items:center;gap:8px;padding:5px 9px;color:#7160ac}
+.recapSlot>span{display:grid;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;background:#e6e0ff;color:#6644a0;font:900 14px var(--font-family-base)}
+.recapSlot>em{font:800 12px var(--font-family-base);font-style:normal}
+.recapSlot button{background:#f0e8ff!important;color:#5c459f!important;white-space:normal!important;text-align:left!important;height:auto!important;min-height:35px!important;padding:6px 10px!important;font-weight:900!important}
+.recapChoices{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.recapChoices button{min-height:48px!important;height:auto!important;white-space:normal!important;border-radius:13px!important;padding:8px 11px!important;font-weight:900!important;background:#fffefa!important;color:#6650a1!important}
+.recapChoices button:disabled{opacity:.43!important}
+.recapActions{display:flex;gap:9px;justify-content:space-between;align-items:center;margin-top:15px;flex-wrap:wrap}
+.recapActions button{font-weight:900!important}.recapActions button:first-child{background:#ffffffd6!important;color:#6953ae!important}
+.recapActions button:last-child{background:#ffe19a!important;color:#52358d!important;border:0!important}
+.sceneSpeaking{animation:sceneTalk .55s ease-in-out infinite alternate!important;filter:drop-shadow(0 0 15px #ffdf82)!important}
+@keyframes sceneTalk{from{scale:1;rotate:-2deg}to{scale:1.055;rotate:2deg}}
+@media(prefers-reduced-motion:reduce){.sceneSpeaking{animation:none!important}}
+.sceneOverlay{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:#282054c9;padding:15px;overflow:auto}
+.sceneCard{max-width:690px;width:100%;border:5px solid #fff;border-radius:27px;background:#fbf7ff;box-shadow:0 24px 80px #221748a6;overflow:hidden}
+.sceneTop{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;padding:13px 18px;color:#7055ae;font:900 10px var(--font-family-base);letter-spacing:.09em}
+.sceneTop button{color:#7962b3!important;font-size:12px!important;font-weight:900!important}
+.sceneSky{height:340px;background:radial-gradient(circle at 50% 20%,#a8a3ef 0%,#6861be 66%,#4f3f97);position:relative;overflow:hidden}
+.sceneDecor{position:absolute;inset:0;color:#fff3bb;letter-spacing:27px;font-size:29px;top:20px;opacity:.8}
+.sceneMoon{position:absolute;top:15px;right:32px;font-size:75px;color:#ffda9e;filter:drop-shadow(0 0 22px #fff5a5)}
+.sceneLeft,.sceneRight{position:absolute;width:165px;height:165px;object-fit:cover;border:6px solid #fff;border-radius:50%;box-shadow:0 8px 20px #4c388b55;top:38px;animation:panelSlide 850ms ease-out both}
+.sceneLeft{left:11%}.sceneRight{right:8%;animation-delay:.2s;top:65px;width:126px;height:126px;animation-name:panelFloat}
+.sceneDialogue{position:absolute;bottom:22px;left:5%;width:90%;border:3px solid #f5daff;background:#fff;border-radius:24px;padding:18px 21px;box-shadow:0 6px 0 #ecd3ff}
+.sceneDialogue strong{display:block;color:#8460cc;font:900 11px var(--font-family-base);letter-spacing:.13em;margin-bottom:4px}
+.sceneDialogue p{font:900 clamp(15px,2.4vw,20px)/1.43 var(--font-family-display);color:#42337e;margin:0}
+.sceneControls{padding:16px 20px;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:9px;flex-wrap:wrap}
+.sceneControls button{font-weight:900!important}.sceneControls>button:last-child{background:#ffdc87!important;color:#624399!important;border:0!important}
+.sceneDots{font:900 17px var(--font-family-base);color:#c9ace4;letter-spacing:3px}
+@keyframes signalFlash{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes floatSatellite{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes panelSlide{0%{transform:translateX(-45px) rotate(-12deg);opacity:0}100%{transform:translateX(0) rotate(-3deg);opacity:1}}
+@keyframes panelFloat{0%{transform:translateX(35px) translateY(14px);opacity:0}100%{transform:translateX(0) translateY(0);opacity:1}}
+@media(max-width:740px){
+.phaseWrap,.farWrap,.relayWrap,.recapWrap{padding:12px;min-height:255px}.missionSub{font-size:12px}
+.phaseSlots,.phaseChoices{gap:4px}.phaseSlot{height:78px;border-radius:11px;padding:4px 1px}.phaseSlot>span{font-size:23px}.phaseSlot small{font-size:8px}
+.phaseChip{height:82px!important;padding:5px 2px!important;border-radius:11px!important}.phaseChip>span{font-size:29px}.phaseChip strong{font-size:9px}
+.farSky{height:230px}.spinMoon{width:125px!important;height:125px!important;min-width:125px!important;min-height:125px!important;left:calc(50% - 62px)!important;top:35px}.littleRover{font-size:34px;top:42px;left:39px}.farScreen{font-size:9px}
+.relaySpace{height:200px}.earthNode,.roverNode{font-size:35px}.moonNode{font-size:55px}.earthNode small,.moonNode small,.roverNode small{font-size:8px}
+.relayOptions button{min-height:97px!important}.relayOptions button strong{font-size:10px}.relayOptions button small{font-size:9px}.relayOptions button>span{font-size:22px}
+.recapChoices button{font-size:12px!important;padding:7px 9px!important}
+.sceneSky{height:315px}.sceneLeft{width:132px;height:132px;left:7%}.sceneRight{width:98px;height:98px;right:8%}.sceneDialogue{bottom:15px;padding:13px 15px}.sceneDialogue p{font-size:16px}
+.sceneTop{padding:10px}.sceneControls{padding:12px;gap:6px}.sceneControls>button{font-size:11px!important}
+}
+@media(prefers-reduced-motion:reduce){.sceneLeft,.sceneRight,.relaySatellite,.relayArc{animation:none!important}.spinMoon{transition:none!important}}
